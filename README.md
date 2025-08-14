@@ -1,5 +1,3 @@
-
-
 # 🌦️ MCP Weather Server
 
 A simple and modular **MCP (Modular Command Protocol) server** that exposes weather-related tools — perfect for integration with AI agents, LLMs, or any tool-using client.
@@ -10,6 +8,10 @@ This project demonstrates how to create and serve tools such as:
 * `get_forecast(latitude, longitude)`
 
 Designed to be lightweight, clean, and easy to extend.
+
+<a href="https://glama.ai/mcp/servers/@jeannassereldine/mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jeannassereldine/mcp-server/badge" alt="Weather Server MCP server" />
+</a>
 
 ---
 
@@ -117,7 +119,3 @@ Pull requests are welcome! Feel free to open issues or suggest features you'd li
 ## 🔗 Related
 
 * 📄 [Original article on LinkedIn](#) ← *(https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7349014151165313025)*
-
-
-
-
